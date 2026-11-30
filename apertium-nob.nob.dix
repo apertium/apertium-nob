@@ -20980,6 +20980,7 @@
 <e r="RL" lm="for å hente"><i>for<b/>å<b/>hente</i><par n="dagevis__adv"/></e>
 <e r="RL" lm="for å rekruttere"><i>for<b/>å<b/>rekruttere</i><par n="dagevis__adv"/></e>
 <e lm="for øvrig">        <i>for<b/>øvrig</i><par n="dagevis__adv"/></e>
+<e lm="forøvrig">        <p><l>forøvrig</l><r>for<b/>øvrig</r></p><par n="dagevis__adv"/></e>
 <e lm="for">        <i>for</i><par n="dagevis__adv"/></e>
 <e lm="foran">        <i>foran</i><par n="dagevis__adv"/></e>
 <e lm="forbi">        <i>forbi</i><par n="dagevis__adv"/></e>
@@ -21028,7 +21029,6 @@
 <e lm="fortsatt med">        <i>fortsatt<b/>med</i><par n="dagevis__adv"/></e>
 <e lm="foruten">        <i>foruten</i><par n="dagevis__adv"/></e>
 <e lm="forutsetningsvis">        <i>forutsetningsvis</i><par n="dagevis__adv"/></e>
-<e lm="forøvrig">        <i>forøvrig</i><par n="dagevis__adv"/></e>
 <e lm="fra den kanten">        <i>fra<b/>den<b/>kanten</i><par n="dagevis__adv"/></e>
 <e lm="fra denne kanten">        <i>fra<b/>denne<b/>kanten</i><par n="dagevis__adv"/></e>
 <e lm="fra før av">        <i>fra<b/>før<b/>av</i><par n="dagevis__adv"/></e>
@@ -26867,6 +26867,7 @@
 <e lm="lange">           <i>lang</i><par n="di/e__vblex_adj"/></e>
 <e lm="leire">           <i>leir</i><par n="di/e__vblex_adj"/></e>
 <e lm="bestå">           <i>best</i><par n="st/å__vblex_adj"/></e>
+<e lm="bestå i">         <i>best</i><par n="st/å__vblex_adj"/><ig><b/>i</ig></e>
 <e lm="laste">           <i>last</i><par n="di/e__vblex_adj"/></e>
 <e lm="rolle">           <i>roll</i><par n="di/e__vblex_adj"/></e>
 <e lm="samarbeide">      <i>samarbeid</i><par n="di/e__vblex_adj"/></e>
@@ -33260,6 +33261,7 @@
 <e lm="gå under">               <i>g</i><par n="g/å_no-cp__vblex_adj"/><ig><b/>under</ig></e>
 <e lm="gå ut på dypere vann"><i>g</i><par n="g/å_no-cp__vblex_adj"/><ig><b/>ut<b/>på<b/>dypere<b/>vann</ig></e>
 <e lm="gå ut på ski">    <i>g</i><par n="g/å_no-cp__vblex_adj"/><ig><b/>ut<b/>på<b/>ski</ig></e>
+<e lm="gå ut på">    <i>g</i><par n="g/å_no-cp__vblex_adj"/><ig><b/>ut<b/>på</ig></e>
 <e lm="gå ved">          <i>g</i><par n="g/å_no-cp__vblex_adj"/><ig><b/>ved</ig></e>
 <e lm="gå vekk">                <i>g</i><par n="g/å_no-cp__vblex_adj"/><ig><b/>vekk</ig></e>
 <e lm="gå bort">                <i>g</i><par n="g/å_no-cp__vblex_adj"/><ig><b/>bort</ig></e>
