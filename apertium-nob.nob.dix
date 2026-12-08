@@ -60460,6 +60460,7 @@
 <e lm="super">           <i>super</i><par n="uer__n"/></e>
 <e lm="verdensrekord">   <i>verdensrekord</i><par n="ep_\Ø__n"/></e>
 <e lm="utstilling">      <i>utstilling</i><par n="då_\s__n"/></e>
+<e r="LR" lm="utsilling" c="typo"><p><l>utsilling</l><r>utstilling</r></p><par n="då_\s__n"/></e>
 <e lm="innstilling">     <i>innstilling</i><par n="då_\s__n"/></e>
 <e lm="villa">           <i>villa</i><par n="ep_\Ø__n"/></e>
 <e lm="utbredelse">      <i>utbredelse</i><par n="re_\s__n"/></e>
@@ -64800,6 +64801,7 @@
 <e lm="buddhist"><i>buddhist</i><par n="ep_\Ø__n"/></e>
 <e lm="budrått"><i>budrått</i><par n="ep_\Ø__n"/></e>
 <e lm="budsjett"><i>budsjett</i><par n="ja_\Ø__n"/></e>
+<e r="LR" lm="budjsett" c="typo"> <p><l>budjsett</l><r>budsjett</r></p><par n="ja_\Ø__n"/></e>
 <e lm="budsjett-termin"><i>budsjett-termin</i><par n="ep_\Ø__n"/></e>
 <e lm="budsjettdebatt"><i>budsjettdebatt</i><par n="ep_\Ø__n"/></e>
 <e lm="budsjettermin"><i>budsjettermin</i><par n="ep_\Ø__n"/></e>
@@ -78769,6 +78771,8 @@
 <e lm="nordbu"><i>nordbu</i><par n="ep_\Ø__n"/></e>
 <e lm="nordende"><i>nordende</i><par n="re_\Ø__n"/></e>
 <e lm="nordfjording"><i>nordfjording</i><par n="ep_\Ø\s__n"/></e>
+
+<e lm="bugøyfjording"><i>bugøyfjording</i><par n="ep_\Ø\s__n"/></e>
 <e lm="nordhimmel"><i>nordhim</i><par n="sem/mel__n"/></e>
 <e lm="nordisme"><i>nordisme</i><par n="re_\Ø__n"/></e>
 <e lm="nordist"><i>nordist</i><par n="ep_\Ø__n"/></e>
@@ -90830,7 +90834,10 @@
 <e lm="økokatastrofe"><i>økokatastrofe</i><par n="re_\Ø__n"/></e>
 <e lm="økokrise"><i>økokris</i><par n="enk/e_\Ø__n"/></e>
 <e lm="økolog"><i>økolog</i><par n="ep_\Ø__n"/></e>
+<e lm="museolog"><i>museolog</i><par n="ep_\Ø__n"/></e>
 <e lm="økologi"><i>økologi</i><par n="ep_\Ø__n"/></e>
+
+<e lm="museologi"><i>museologi</i><par n="ep_\Ø__n"/></e>
 <e lm="økonom"><i>økonom</i><par n="ep_\Ø__n"/></e>
 <e lm="økonometri"><i>økonometri</i><par n="ep_\Ø__n"/></e>
 <e lm="økonomikk"><i>økonomikk</i><par n="ep_\Ø__n"/></e>
