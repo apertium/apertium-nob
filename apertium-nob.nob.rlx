@@ -33680,6 +33680,7 @@ REMOVE:at-paret (adj pp) IF
 	(-1 periode-beg/sbu)
 	(NOT 1 subst/adj)
 	(NOT 1 komma/konj)
+        (0 (*) - pp)      # dvs. ikkje la denne regelen velja vblex.pp
 ;
 #  "at paret (ikke <perf-part>) kom seg unna med
 # 6.3.2001: not 0 tiltalte: der tiltalte er blitt dømt"
@@ -45870,6 +45871,9 @@ REMOVE:default m + ("verv") IF (0/1 cmp) ; # styreverv, unngå «styrekvervel»
 REMOVE:default ("stempel") IF (0 ("stemple")) ; # «terrorstempla», ikkje «terrorstempelet»
 REMOVE:default ("var") IF (0 ("<varen>"i)) ; # varen, ikkje varet
 REMOVE:default ("sål") ; # såle
+
+REMOVE:default ("pågripe") + pp + nt IF (0 mf) ;
+# Sjølv om «statsoverhode.nt pågrepet.nt» er mogleg, er det nok oftare t.d. «person.m pågrepet.mf»
 
 # TODO: generalisera over dette?
 REMOVE:juniorbokser ("boks") IF (0 ("bokser")) (-1 det + sg) ;
