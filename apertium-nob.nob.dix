@@ -37493,6 +37493,7 @@
 <e lm="virtuell">        <i>virtuel</i><par n="ideel/l__adj"/></e>
 <e lm="flerkulturell">   <i>flerkulturel</i><par n="ideel/l__adj"/></e>
 <e lm="landslagsaktuell"><i>landslagsaktuel</i><par n="ideel/l__adj"/></e>
+<e lm="kontraktuell"><i>kontraktuel</i><par n="ideel/l__adj"/></e>
 
 <e lm="irrasjonell">             <i>irrasjonel</i><par n="ideel/l__adj"/></e>
 <e lm="urasjonell">             <i>urasjonel</i><par n="ideel/l__adj"/></e>
@@ -55017,6 +55018,7 @@
 <e lm="arbeidsintensiv">	<i>arbeidsintensiv</i><par n="auditiv__adj"/></e>
 <e lm="arbeidsekstensiv">	<i>arbeidsekstensiv</i><par n="auditiv__adj"/></e>
 <e lm="subversiv">	<i>subversiv</i><par n="auditiv__adj"/></e>
+<e lm="aversiv">	<i>aversiv</i><par n="auditiv__adj"/></e>
 <e lm="rekursiv">	<i>rekursiv</i><par n="auditiv__adj"/></e>
 <e lm="diskursiv">	<i>diskursiv</i><par n="auditiv__adj"/></e>
 <e lm="recessiv">	<i>recessiv</i><par n="auditiv__adj"/></e>
@@ -69907,6 +69909,7 @@
 <e lm="gravalvor"><i>gravalvor</i><par n="ul__n"/></e>
 <e lm="gravearbeid"><i>gravearbeid</i><par n="marked_\s__n"/></e>
 <e lm="gravemaskin"><i>gravemaskin</i><par n="då__n"/></e>
+<e r="LR" lm="gravemasin" c="typo"><p><l>gravemasin</l><r>gravemaskin</r></p><par n="då__n"/></e>
 <e lm="gravemelding"><i>gravemelding</i><par n="då__n"/></e>
 <e r="LR" lm="gravemelding" c="typo"><p><l>gravmelding</l><r>gravemelding</r></p><par n="då__n"/></e>
 <e lm="gravenstein"><i>gravenstein</i><par n="ep_\s__n"/></e>
@@ -72127,6 +72130,7 @@
 <e lm="inseminant"><i>inseminant</i><par n="ep_\Ø__n"/></e>
 <e lm="inseminasjon"><i>inseminasjon</i><par n="ep_\s__n"/></e>
 <e lm="inseminør"><i>inseminør</i><par n="ep_\Ø__n"/></e>
+<e lm="prokrastinør"><i>prokrastinør</i><par n="ep_\Ø__n"/></e>
 <e lm="inserat"><i>inserat</i><par n="ja_\Ø__n"/></e>
 <e lm="insignium"><i>insigni</i><par n="podi/um__n"/></e>
 <e lm="insinuant"><i>insinuant</i><par n="ep_\Ø__n"/></e>
@@ -73764,6 +73768,7 @@
 <e lm="kjøv"><i>kjøv</i><par n="ul__n"/></e>
 <e lm="klabautermann"><i>klabauterm</i><par n="jam/ann__n"/></e>
 <e lm="klabb"><i>klabb</i><par n="ep_\Ø__n"/></e>
+<e lm="babb"><i>babb</i><par n="ep_\Ø__n"/></e>
 <e lm="klabbeføre"><i>klabbefør</i><par n="ød/e__n"/></e>
 <e lm="kladas"><i>kladas</i><par n="buss_\Ø__n"/></e>
 <e lm="kladd"><i>kladd</i><par n="ep_\Ø__n"/></e>
@@ -75704,6 +75709,7 @@
 <e lm="kåseri"><i>kåseri</i><par n="marked_\Ø__n"/></e>
 <e lm="kåsør"><i>kåsør</i><par n="ep_\Ø__n"/></e>
 <e lm="kø"><i>kø</i><par n="ep_\Ø__n"/></e>
+<e lm="paikø"><i>paikø</i><par n="ep_\Ø__n"/></e>
 <e lm="køkultur"><i>køkultur</i><par n="ep_\Ø__n"/></e>
 <e lm="kølapp"><i>kølapp</i><par n="ep_\Ø__n"/></e>
 <e lm="kønummer"><i>kønum</i><par n="num/mer__n"/></e>
@@ -77537,6 +77543,9 @@
 <e lm="meteor"><i>meteor</i><par n="ep_\Ø__n"/></e>
 <e lm="meteoritt"><i>meteoritt</i><par n="ep_\Ø__n"/></e>
 <e lm="meteorolog"><i>meteorolog</i><par n="ep_\Ø__n"/></e>
+<e r="LR" lm="metereolog" c="typo"><p><l>metereolog</l><r>meteorolog</r></p><par n="ep_\Ø__n"/></e>
+<e r="LR" lm="meterolog" c="typo"><p><l>meterolog</l><r>meteorolog</r></p><par n="ep_\Ø__n"/></e>
+<e r="LR" lm="metrolog" c="typo"><p><l>metrolog</l><r>meteorolog</r></p><par n="ep_\Ø__n"/></e>
 <e lm="isvarsler">     <i>isvarsler</i><par n="uer__n"/></e>
 <e lm="flomvarsler">     <i>flomvarsler</i><par n="uer__n"/></e>
 <e lm="snøskredvarsler">     <i>snøskredvarsler</i><par n="uer__n"/></e>
@@ -100685,6 +100694,7 @@
 <e lm="brenselforsyning"><i>brenselforsyning</i><par n="då__n"/></e>
 <e lm="sterilforsyning"><i>sterilforsyning</i><par n="då__n"/></e>
 <e lm="brenselscelle"><i>brenselscell</i><par n="enk/e__n"/></e>
+<e r="LR" lm="brenselcelle" c="typo"><p><l>brenselcell</l><r>brenselscell</r></p><par n="enk/e__n"/></e>
 <e lm="brenselsforbruk"><i>brenselsforbruk</i><par n="ul_\s__n"/></e>
 <e lm="brenselsolje"><i>brenselsolj</i><par n="enk/e__n"/></e>
 <e lm="brenselsstav"><i>brenselsstav</i><par n="ep_\Ø__n"/></e>
