@@ -15669,6 +15669,11 @@ REMOVE ("hvor") + cnjsub IF
         (2 ("margin"))
         ;
 # "...ytterst knepen margin"
+"<Sett>" REMOVE:sett-sammen-bordet ("se") IF
+        (1 ("sammen"))
+        (2 n)
+        ;
+# "Sett sammen bordet"
 
 "<bestemt>" REMOVE:endelig-bestemt adj IF
         (-1 ("endelig"))
