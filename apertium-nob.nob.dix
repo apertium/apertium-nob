@@ -36742,6 +36742,7 @@
 <e lm="utrykkelig" c="typo">     <p><l>utrykkelig</l><r>uttrykkelig</r></p><par n="minst__adj"/></e>
 <e lm="utvendig">        <i>utvendig</i><par n="minst__adj"/></e>
 <e lm="utvetydig">       <i>utvetydig</i><par n="minst__adj"/></e>
+<e r="LR" lm="utvetydelig" c="typo"><p><l>utvetydelig</l><r>utvetydig</r></p><par n="minst__adj"/></e>
 <e lm="utålmodig">       <i>utålmodig</i><par n="minst__adj"/></e>
 <e lm="uutholdelig">     <i>uutholdelig</i><par n="minst__adj"/></e>
 <e lm="uverdig">         <i>uverdig</i><par n="minst__adj"/></e>
@@ -60211,6 +60212,7 @@
 <e lm="skuespill">       <i>skuespill</i><par n="ul__n"/></e>
 <e lm="psalter">         <i>psalter</i><par n="uer__n"/></e>
 <e lm="psykologi">       <i>psykologi</i><par n="ep_\Ø__n"/></e>
+<e r="LR" lm="pyskologi" c="typo"><p><l>pyskologi</l><r>psykologi</r></p><par n="ep_\Ø__n"/></e>
 <e lm="organisasjon">    <i>organisasjon</i><par n="ep_\s__n"/></e>
 <e lm="antidopingorganisasjon">    <i>antidopingorganisasjon</i><par n="ep_\s__n"/></e>
 <e lm="premiere">        <i>premiere</i><par n="re_\Ø__n"/></e>
